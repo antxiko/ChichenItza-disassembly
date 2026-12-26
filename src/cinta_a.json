@@ -1,0 +1,159 @@
+{
+ "version": [
+  1,
+  21
+ ],
+ "blocks": [
+  {
+   "id": 53,
+   "head": "5453582e5249505045522020202020200f0000006d616b655453582076302e382e3562",
+   "info": "META TSX.RIPPER = makeTSX v0.8.5b"
+  },
+  {
+   "id": 53,
+   "head": "5453582e4c4f414420202020202020200900000052554e224341533a22",
+   "info": "META TSX.LOAD = RUN\"CAS:\""
+  },
+  {
+   "id": 53,
+   "head": "544f5345432e4e414d45202020202020530000004368696368656e2049747ac3a120283139393229284176656e74757261732041442c2044696e616d69632c2044726f292853696465204129284553295b215d5b52554e274341532d275d5b76302e382e35625d",
+   "info": "META TOSEC.NAME = Chichen ItzÃ¡ (1992)(Aventuras AD, Dinamic, Dro)(Side A)(ES)[!][RUN'CAS-'][v0.8.5b]"
+  },
+  {
+   "id": 50,
+   "head": "430009000c4368696368656e2049747a61010844726f20536f6674020c4176656e747572617320414403043139393204026573050467616d65060007000806536964652041",
+   "info": "ARCHIVE 0x00=Chichen Itza | 0x01=Dro Soft | 0x02=Aventuras AD | 0x03=1992 | 0x04=es | 0x05=game | 0x06= | 0x07= | 0x08=Side A"
+  },
+  {
+   "id": 75,
+   "head": "6904b602fe776c05b6022454",
+   "info": "KCS  pause=1129ms pilot=30718x694T bit0=1388T bit1=694T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "eaeaeaeaeaeaeaeaeaea706172746531"
+  },
+  {
+   "id": 75,
+   "head": "c812b602fe1d6c05b6022454",
+   "info": "KCS  pause=4808ms pilot=7678x694T bit0=1388T bit1=694T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "cargador"
+  },
+  {
+   "id": 75,
+   "head": "5404b702ff776e05b7022454",
+   "info": "KCS  pause=1108ms pilot=30719x695T bit0=1390T bit1=695T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0736c6f747320"
+  },
+  {
+   "id": 75,
+   "head": "950ab702ff1d6e05b7022454",
+   "info": "KCS  pause=2709ms pilot=7679x695T bit0=1390T bit1=695T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    36864,
+    37120,
+    36864
+   ]
+  },
+  {
+   "id": 75,
+   "head": "5504b702fe776e05b7022454",
+   "info": "KCS  pause=1109ms pilot=30718x695T bit0=1390T bit1=695T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0736372202020"
+  },
+  {
+   "id": 75,
+   "head": "6e0db602001e6c05b6022454",
+   "info": "KCS  pause=3438ms pilot=7680x694T bit0=1388T bit1=694T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    34816,
+    41985,
+    34816
+   ]
+  },
+  {
+   "id": 75,
+   "head": "5204b702fe776e05b7022454",
+   "info": "KCS  pause=1106ms pilot=30718x695T bit0=1390T bit1=695T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0706172743120"
+  },
+  {
+   "id": 75,
+   "head": "230eb802fe1d7005b8022454",
+   "info": "KCS  pause=3619ms pilot=7678x696T bit0=1392T bit1=696T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    36864,
+    53024,
+    52992
+   ]
+  },
+  {
+   "id": 75,
+   "head": "5504b902fe777205b9022454",
+   "info": "KCS  pause=1109ms pilot=30718x697T bit0=1394T bit1=697T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0706172743131"
+  },
+  {
+   "id": 75,
+   "head": "aa0bb902fe1d7205b9022454",
+   "info": "KCS  pause=2986ms pilot=7678x697T bit0=1394T bit1=697T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    36864,
+    53280,
+    53248
+   ]
+  },
+  {
+   "id": 75,
+   "head": "5704b902fe777205b9022454",
+   "info": "KCS  pause=1111ms pilot=30718x697T bit0=1394T bit1=697T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0706172743120"
+  },
+  {
+   "id": 75,
+   "head": "dd0bb902fe1d7205b9022454",
+   "info": "KCS  pause=3037ms pilot=7678x697T bit0=1394T bit1=697T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    36433,
+    45056,
+    36433
+   ]
+  },
+  {
+   "id": 75,
+   "head": "5904ba02fe777405ba022454",
+   "info": "KCS  pause=1113ms pilot=30718x698T bit0=1396T bit1=698T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0646d73786920"
+  },
+  {
+   "id": 75,
+   "head": "f307b902fe1d7205b9022454",
+   "info": "KCS  pause=2035ms pilot=7678x697T bit0=1394T bit1=697T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    45056,
+    53608,
+    45056
+   ]
+  },
+  {
+   "id": 75,
+   "head": "5904ba02fe777405ba022454",
+   "info": "KCS  pause=1113ms pilot=30718x698T bit0=1396T bit1=698T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0706172743133"
+  },
+  {
+   "id": 75,
+   "head": "0000ba02fe1d7405ba022454",
+   "info": "KCS  pause=0ms pilot=7678x698T bit0=1396T bit1=698T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    53760,
+    54168,
+    54120
+   ]
+  }
+ ]
+}

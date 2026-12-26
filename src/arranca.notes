@@ -1,0 +1,20 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0xd368 El final del ultimo fichero: BLOAD lo arranca, pone en su sitio lo que falta de la base de datos y salta al interprete.
+B 0xd368 Los dibujos y el interprete no se mueven: la cinta los carga ya donde van.
+L 0xd368 arranca
+D 0xd396 0xd399 sobra Lo que sobra
+C 0xd369 lo ultimo de la base de datos de la primera parte. En la segunda cinta estan los mismos bytes, que alli no hacen falta
+C 0xd36c donde va
+C 0xd36f cuanto: llega justo al final que dice la cabecera (0x8168)
+C 0xd374 la configuracion de toda la RAM
+C 0xd377 para el interprete
+C 0xd37a la del BASIC
+C 0xd37d tambien
+C 0xd380 y las subranuras
+C 0xd386 si la ranura 3 esta ampliada, en 0xFFFF se lee lo contrario de lo que se ha escrito
+C 0xd38b es RAM: no esta ampliada
+C 0xd38d dos nop
+C 0xd390 encima del "im 2" del interprete: con la ranura ampliada, las interrupciones se quedan en modo 1
+C 0xd393 a empezar
+C 0xd372 copia 360 bytes
+L 0xd393 arranca_1

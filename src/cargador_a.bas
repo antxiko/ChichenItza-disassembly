@@ -1,0 +1,2 @@
+10 SCREEN2:COLOR 15,0,0:CLEAR 10,&H87FF:BLOAD"cas:",R:BLOAD"cas:",R:BLOAD"cas:",R:BLOAD"cas:",R:BLOAD"cas:":BLOAD"cas:":BLOAD"cas:",R
+
